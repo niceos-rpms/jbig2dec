@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "jbig2dec-0.20.tar.gz",
+      "gost12": "40d302ca27e58bc08d7eb9fbbad5390af22635cfdc56bec9ac2a26b9a4d00b56",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "jbig2dec-0.20.tar.gz",
+      "remote_url": "https://github.com/ArtifexSoftware/jbig2dec/releases/download/0.20/jbig2dec-0.20.tar.gz",
+      "sha256": "7b63ff6470289547e7a3a0f145cb8ea6c2afffdd65645b7d87d3b7febc96fb3a",
+      "size": 497524,
+      "token": "https://github.com/ArtifexSoftware/jbig2dec/releases/download/0.20/jbig2dec-0.20.tar.gz",
+      "wanted": "jbig2dec-0.20.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "jbig2dec",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.20-1",
+    "name": "jbig2dec",
+    "release": "1",
+    "version": "0.20"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "jbig2dec.spec",
+    "gost12": "5dacf78fa80711c58323bdc777694be01fe4172a0f5c1e775bd4a27f5227672e",
+    "preprocessed_sha256": "44d365ac4cfb091e822222723b0644a27f4afdc2f428955331c779ca1887190f",
+    "sha256": "7de5a04ebb8a55b531b6b3319fc644009ac11cf31a4a642178c54bb48bae546c"
+  }
+}

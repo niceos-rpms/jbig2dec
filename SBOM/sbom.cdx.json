@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jbig2dec.com"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "AGPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "jbig2dec",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "jbig2dec"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.20-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7de5a04ebb8a55b531b6b3319fc644009ac11cf31a4a642178c54bb48bae546c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c57f76d103b0e241235ae4bbe8fa9719fa29174ab9e732bdffe8f9223c8c718e"
+        }
+      ],
+      "purl": "pkg:rpm/jbig2dec@0.20-1",
+      "type": "library",
+      "version": "0.20-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7b63ff6470289547e7a3a0f145cb8ea6c2afffdd65645b7d87d3b7febc96fb3a"
+        }
+      ],
+      "name": "jbig2dec-0.20.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/ArtifexSoftware/jbig2dec/releases/download/0.20/jbig2dec-0.20.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jbig2dec-0.20.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jbig2dec.com"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "AGPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "jbig2dec",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "jbig2dec"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.20-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7de5a04ebb8a55b531b6b3319fc644009ac11cf31a4a642178c54bb48bae546c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c57f76d103b0e241235ae4bbe8fa9719fa29174ab9e732bdffe8f9223c8c718e"
+        }
+      ],
+      "purl": "pkg:rpm/jbig2dec@0.20-1",
+      "type": "library",
+      "version": "0.20-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

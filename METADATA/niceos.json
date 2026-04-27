@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:artifexsoftware:jbig2dec:*:*:*:*:*:*:*:*",
+      "reason": "github ArtifexSoftware/jbig2dec"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:jbig2dec:jbig2dec:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libpng-devel",
+      "libtool",
+      "make"
+    ],
+    "Requires": [
+      "jbig2dec-libs = 0.20-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/jbig2dec@0.20-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c57f76d103b0e241235ae4bbe8fa9719fa29174ab9e732bdffe8f9223c8c718e",
+  "metadata_format": 2,
+  "package_dir": "jbig2dec",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/jbig2dec.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "jbig2dec-0.20.tar.gz",
+        "gost12": "40d302ca27e58bc08d7eb9fbbad5390af22635cfdc56bec9ac2a26b9a4d00b56",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "jbig2dec-0.20.tar.gz",
+        "remote_url": "https://github.com/ArtifexSoftware/jbig2dec/releases/download/0.20/jbig2dec-0.20.tar.gz",
+        "sha256": "7b63ff6470289547e7a3a0f145cb8ea6c2afffdd65645b7d87d3b7febc96fb3a",
+        "size": 497524,
+        "token": "https://github.com/ArtifexSoftware/jbig2dec/releases/download/0.20/jbig2dec-0.20.tar.gz",
+        "wanted": "jbig2dec-0.20.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.20-1",
+    "gost12": "5dacf78fa80711c58323bdc777694be01fe4172a0f5c1e775bd4a27f5227672e",
+    "license": "AGPL-3.0-or-later",
+    "name_tag": "jbig2dec",
+    "preprocessed_sha256": "44d365ac4cfb091e822222723b0644a27f4afdc2f428955331c779ca1887190f",
+    "release": "1",
+    "sha256": "7de5a04ebb8a55b531b6b3319fc644009ac11cf31a4a642178c54bb48bae546c",
+    "summary": "JBIG2 image decoder",
+    "url": "https://jbig2dec.com",
+    "version": "0.20"
+  },
+  "upstream_hints": {
+    "github": [
+      "ArtifexSoftware/jbig2dec"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "jbig2dec.com"
+    ]
+  }
+}
